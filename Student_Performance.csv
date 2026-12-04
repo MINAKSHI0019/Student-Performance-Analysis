@@ -1,0 +1,14 @@
+Student_ID,Name,Department,Gender,Age,Attendence,Assignment,Midterm,Final,Study Hour,Staisfaction,PASS/FAIL
+101,Ananya,CSE,Female,20,92,18,42,78,12,4,PASS
+102,Rahul,ECE,Male,21,85,16,38,72,8,5,FAIL
+103,Priya,CSE,Female,20,95,19,45,88,9,3,PASS
+104,Arjun,EEE,Male,22,78,14,32,65,20,3,FAIL
+110,Karan,EEE,Male,23,74,13,30,61,16,2,FAIL
+111,Pooja,IT,Female,21,86,16,37,74,15,4,FAIL
+112,Rohit,ECE,Male,22,80,14,34,68,12,5,FAIL
+113,Meera,CSE,Female,20,93,19,44,86,6,3,PASS
+114,Suresh,IT,Male,23,76,15,31,63,19,2,FAIL
+115,Kavya,EEE,Female,22,90,18,43,82,12,5,PASS
+102,Ananya,CSE,Female,20,92,18,42,78,12,4,PASS
+102,Rahul,ECE,Male,21,85,16,38,72,8,5,FAIL
+103,Priya,CSE,Female,20,95,19,45,88,9,3,PASS
