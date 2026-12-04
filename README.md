@@ -36,3 +36,7 @@ The project uses a sample student dataset containing:
 
 ## Expected Outcome
 The project identifies student performance patterns, calculates average marks, compares subject-wise performance and visualizes the relationship between attendance and academic performance.
+## Future Enhancements
+- Include more student records.
+- Develop an interactive performance dashboard.
+- Predict student performance using machine learning.
